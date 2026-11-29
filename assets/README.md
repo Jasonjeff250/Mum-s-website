@@ -1,1 +1,1 @@
-`hero-dress.jpg` is the homepage background image selected for the EDIYESTHRIFTS site.
+`hero-dress.jpg` is the homepage background image selected for the EDIYESTHRIFTS site.![alt text](image-1.png)
